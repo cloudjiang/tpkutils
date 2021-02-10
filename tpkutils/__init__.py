@@ -8,6 +8,8 @@ Tile package files:
 conf.xml: basic tileset info
 conf.cdi: tileset bounding box
 """
+import utils.transport
+import utils.session
 from math import log2
 
 import json
